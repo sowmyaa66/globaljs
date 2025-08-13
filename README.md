@@ -1,0 +1,2 @@
+# globaljs
+GIET
